@@ -1,2 +1,36 @@
 # AI-Engineering
-파이썬으로 공부하는 AI 엔지니어링
+
+파이썬으로 공부하는 AI 엔지니어링 — 코드잇 스프린트 AI 17기 학습 기록.
+
+## 실행 방법 (여기부터)
+
+```bash
+# 1. 이 저장소 받기 (처음 한 번만)
+git clone https://github.com/supurv/AI-Engineering.git
+cd AI-Engineering
+
+# 2. 오늘 파일 실행
+python week01/1210_hello.py
+```
+
+## 오늘 한 것
+
+| 날짜 | 파일 | 배운 것 |
+|---|---|---|
+| 12/10 | `week01/1210_hello.py` | print로 출력하기, 변수에 값 담기 |
+
+## 규칙 (3개만)
+
+1. 폴더는 주 단위: `week01`, `week02` …
+2. 파일은 하루 하나: `MMDD_주제.py` (예: `1211_for_loop.py`)
+3. 커밋 메시지는 한 줄: `1210 print 연습`
+
+## 폴더
+
+```
+AI-Engineering/
+├── README.md          # 이 파일 (실행 명령어 + 기록 표)
+├── week01/
+│   └── 1210_hello.py
+└── week02/
+```

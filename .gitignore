@@ -1,0 +1,10 @@
+# 파이썬이 만드는 임시 파일은 올리지 않기
+__pycache__/
+*.pyc
+
+# 가상환경 / 노트북 체크포인트
+.venv/
+.ipynb_checkpoints/
+
+# 비밀번호, API 키가 든 파일
+.env
