@@ -18,6 +18,8 @@ python week01/1210_hello.py
 | 날짜 | 파일 | 배운 것 |
 |---|---|---|
 | 12/10 | `week01/1210_hello.py` | print로 출력하기, 변수에 값 담기 |
+| 12/11 | `week01/1211_overfitting.py` | 과적합·정규화(Dropout, Weight Decay, BatchNorm, Early Stopping) 연습 |
+| 12/12 | `week01/1212_gradient_vanishing.py` | 기울기 소실(20층 Sigmoid vs ReLU + He 초기화, BatchNorm 비교) 연습 |
 
 ## 규칙 (3개만)
 
