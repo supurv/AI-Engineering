@@ -22,6 +22,7 @@ python week01/1210_hello.py
 | 12/12 | `week01/1212_gradient_vanishing.py` | 기울기 소실(20층 Sigmoid vs ReLU + He 초기화, BatchNorm 비교) 연습 |
 | 12/14 | `week01/1214_dataset_dataloader.py` | Dataset·DataLoader로 미니배치 만들기, Fashion-MNIST MLP 분류(학습 5단계, 정확도) 정리 |
 | 12/15 | `week01/1215_pytorch_basics.py` | PyTorch 텐서 기초: arange·view/reshape, 인덱싱·슬라이싱, squeeze/unsqueeze, 타입 캐스팅, cat/stack, 행렬곱, autograd, 활성화 함수, device |
+| 12/16 | `week01/1216_pytorch_quickstart.py` | PyTorch 최소 작동 quickstart: 텐서 만들기(arange·view/reshape), nn.Linear 모델, MSELoss·SGD, 학습 4단계(zero_grad→forward→backward→step)로 loss 줄이기 |
 
 ## 규칙 (3개만)
 
