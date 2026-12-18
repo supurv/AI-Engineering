@@ -24,6 +24,7 @@ python week01/1210_hello.py
 | 12/15 | `week01/1215_pytorch_basics.py` | PyTorch 텐서 기초: arange·view/reshape, 인덱싱·슬라이싱, squeeze/unsqueeze, 타입 캐스팅, cat/stack, 행렬곱, autograd, 활성화 함수, device |
 | 12/16 | `week01/1216_pytorch_quickstart.py` | PyTorch 최소 작동 quickstart: 텐서 만들기(arange·view/reshape), nn.Linear 모델, MSELoss·SGD, 학습 4단계(zero_grad→forward→backward→step)로 loss 줄이기 |
 | 12/17 | `week01/1217_cnn_basics.py` | CNN 기초: MLP vs CNN 가중치 수 비교(3,072,000 vs 1,728), 출력 크기 공식 (입력+2P-K)//S+1, nn.Conv2d·nn.ReLU·nn.MaxPool2d 블록으로 32×32 이미지 통과시키며 모양 변화 확인 |
+| 12/18 | `week01/1218_cnn_evolution.py` | CNN 모델 발전 과정: LeNet(1998)→AlexNet(2012)→VGG(2014)→GoogLeNet(2014)→ResNet(2015) 각각의 구조·등장 이유 정리, 3×3 두 층이 5×5 한 층보다 파라미터 28%↓, 1×1 Conv로 153,632→15,920개(약 1/10), `out = F(x) + x` Skip Connection 모양 유지·항등 보장 확인 |
 
 ## 규칙 (3개만)
 
