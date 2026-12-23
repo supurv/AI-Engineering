@@ -27,6 +27,7 @@ python week01/1210_hello.py
 | 12/18 | `week01/1218_cnn_evolution.py` | CNN 모델 발전 과정: LeNet(1998)→AlexNet(2012)→VGG(2014)→GoogLeNet(2014)→ResNet(2015) 각각의 구조·등장 이유 정리, 3×3 두 층이 5×5 한 층보다 파라미터 28%↓, 1×1 Conv로 153,632→15,920개(약 1/10), `out = F(x) + x` Skip Connection 모양 유지·항등 보장 확인 |
 | 12/21 | `week01/1221_rnn_basics.py` | RNN 기초: `h_t = tanh(W_x x_t + W_h h_{t-1} + b)`를 손으로 계산해 nn.RNN 출력과 비교, 시점이 달라도 가중치 공유, nn.RNN·nn.LSTM·nn.GRU 출력 모양과 파라미터 수(416·1,664·1,248개, GRU는 LSTM의 3/4), LSTM 게이트 4묶음(i·f·g·o)과 Cell State, Many-to-One 분류(마지막 h), 양방향 LSTM(특성 32=16×2), 20시점에서 첫 입력 차이가 사라지는 장기 의존성 확인 |
 | 12/22 | `week01/1222_sentiment_analysis.py` | 텍스트 감성 분석 파이프라인: 문장 → 토큰화 → 어휘 사전(0=패딩, 1=미등록)·정수 인코딩 → 앞쪽 0 패딩 → `nn.Embedding(padding_idx=0)` → `nn.LSTM` 마지막 Hidden State → `nn.Linear` 이진 분류, `BCEWithLogitsLoss`로 50스텝 학습(loss 0.69→0.00, 정확도 100%), 새 문장 긍정 확률 예측 |
+| 12/23 | `week01/1223_autoencoder.py` | AutoEncoder 기초: 입력 → 인코더(784→256→32) → 잠재 벡터 z → 디코더(32→256→784)+Sigmoid → `MSELoss(x_hat, images)`(정답은 라벨이 아닌 입력 자신) 5단계 구조와 AutoEncoder class 코드, 변형 비교(Denoising=입력에 노이즈·정답은 원본, Sparse=손실+λΣ\|z\|, VAE=평균·분산 출력→샘플링), 잠재 벡터 32→16은 인코더 마지막·디코더 첫 Linear만 바꿈, 활용(특징 추출·이상 탐지·생성) |
 
 ## 규칙 (3개만)
 
